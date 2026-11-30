@@ -129,8 +129,11 @@ section{padding:100px 0}
 /* About */
 .about{background:#F4F2EC}
 .about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:start}
-.portrait{background:var(--sand)}
-.portrait img.mark{width:100%;height:auto;padding:12% 10% 8%}
+.portrait{background:var(--sand);position:sticky;top:100px}
+.portrait img.photo{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.cohosts{margin-top:34px}
+.cohosts img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.cohosts figcaption{font-family:var(--sans);font-size:14px;color:#555;margin-top:10px}
 .portrait .cap{font-family:var(--sans);color:var(--ivory);background:var(--charcoal);padding:14px 18px;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
 .about .label{color:var(--dusk)}
 .facts{display:grid;grid-template-columns:1fr 1fr;gap:18px 32px;margin-top:34px;padding-top:28px;border-top:1px solid #D9D5CB}
@@ -158,7 +161,7 @@ footer img{height:56px;width:auto}
   .services .grid{grid-template-columns:1fr 1fr}
   .work .cards{grid-template-columns:1fr 1fr}
   .principles .grid{grid-template-columns:1fr}
-  .portrait{max-width:420px}
+  .portrait{max-width:420px;position:static}
 }
 @media (max-width:640px){
   body{font-size:16px}
@@ -273,7 +276,7 @@ footer img{height:56px;width:auto}
 <section class="about" id="about">
   <div class="wrap">
     <div class="portrait">
-      <img class="mark" src="assets/logocontrast.png" alt="" aria-hidden="true">
+      <img class="photo" src="assets/headshot.jpg" alt="Matt Morgan, founder of Fountain City Strategy" width="800" height="1000">
       <div class="cap">Matt Morgan · Founder</div>
     </div>
     <div>
@@ -281,7 +284,11 @@ footer img{height:56px;width:auto}
       <h2>Hi, I'm <strong>Matt Morgan.</strong></h2>
       <p>I started Fountain City Strategy to give growing companies the kind of senior marketing and partnership leadership that usually takes a full-time executive hire.</p>
       <p>For more than a decade I have led cross-functional initiatives across software project management, tourism and hospitality operations, and gaming media. I have managed six-figure partnerships and campaigns, built the analytical systems that track their success, and worked directly with executive teams on budgets and strategy.</p>
-      <p>I also host and produce the EDHRECast podcast and YouTube channel in the Magic: The Gathering community, so I know firsthand what it takes to build an audience and keep it.</p>
+      <p>I also spent over 10 years as a creator and influencer personally, hosting and producing the EDHRECast podcast and YouTube Channel. The podcast grew to over 114,000 subscribers and became fully sustainable through brand deals and activations I personally grew, so I bring a unique perspective to everyone looking to grow their creator and influencer programs and how to build audiences.</p>
+      <figure class="cohosts">
+        <img src="assets/edhrecastcohosts.jpg" alt="Matt Morgan with his EDHRECast cohosts at MagicCon" width="1200" height="900" loading="lazy">
+        <figcaption>With my EDHRECast cohosts at MagicCon.</figcaption>
+      </figure>
       <div class="facts">
         <div><strong>Based in</strong>Kansas City, Missouri</div>
         <div><strong>Works with</strong>Growing brands, B2B firms, and nonprofits</div>
