@@ -172,6 +172,9 @@ footer img{height:56px;width:auto}
   .services .grid,.work .cards,.facts{grid-template-columns:1fr}
   .hero .mark{display:none}
 }
+.nav ul a{white-space:nowrap}
+@media (max-width:1100px){.nav ul{gap:20px}.nav ul a{font-size:13px;letter-spacing:.1em}}
+@media (max-width:860px){.nav ul li:not(.keep){display:none}}
 </style>
 </head>
 <body>
@@ -182,7 +185,8 @@ footer img{height:56px;width:auto}
     <nav aria-label="Main">
       <ul>
         <li><a href="#services">Services</a></li>
-        <li><a href="#engagements">Working together</a></li>
+        <li><a href="#engagements">Working Together</a></li>
+        <li><a href="/results.html">Results</a></li>
         <li><a href="#about">About</a></li>
         <li class="keep"><a class="cta" href="#contact">Contact</a></li>
       </ul>
