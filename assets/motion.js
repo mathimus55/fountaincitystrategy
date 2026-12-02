@@ -61,7 +61,7 @@
   function countUp(el){
     var raw = el.textContent;
     var m = raw.match(/^([^\d]*)([\d,]+)(.*)$/);
-    if (!m || reduce || /→|\//.test(raw) || /^[.]/.test(m[3])) return;
+    if (!m || reduce || /→|\//.test(raw) || /^[.]/.test(m[3]) || /\d/.test(m[3])) return;
     var end = parseInt(m[2].replace(/,/g, ''), 10), start = null, dur = 1400;
     function tick(t){
       if (!start) start = t;
