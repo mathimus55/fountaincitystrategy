@@ -183,6 +183,15 @@ footer img{height:56px;width:auto}
 .about a.more::after{content:" \2192"}
 .about a.more:hover{color:var(--charcoal)}
 .note + .note{margin-top:6px}
+
+/* Hero headshot and About logo swap */
+.hero .heropic{justify-self:end;width:100%;max-width:380px;margin:0;background:var(--sand)}
+.hero .heropic img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.hero .heropic figcaption{font-family:var(--sans);color:var(--ivory);background:var(--charcoal);padding:14px 18px;font-size:14px;letter-spacing:.14em;text-transform:uppercase}
+.portrait.logo{background:var(--dusk);padding:clamp(28px,4vw,48px)}
+.portrait.logo img.brandmark{display:block;width:100%;height:auto}
+@media (max-width:900px){.hero .heropic{justify-self:start;max-width:300px}}
+@media (max-width:600px){.hero .heropic{max-width:240px}}
 </style>
 <link rel="stylesheet" href="assets/motion.css">
 </head>
@@ -217,7 +226,10 @@ footer img{height:56px;width:auto}
         <a class="btn ghost" href="#approach">See how I work</a>
       </div>
     </div>
-    <img class="mark" src="assets/logoblue.png" alt="Fountain City Strategy logo. Memorable, detailed, impactful. Established 2026, located in Kansas City." width="900" height="841">
+    <figure class="heropic">
+      <img src="assets/headshotsuit.jpg" alt="Matt Morgan, founder of Fountain City Strategy" width="607" height="758">
+      <figcaption>Matt Morgan · Founder</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -289,9 +301,8 @@ footer img{height:56px;width:auto}
 
 <section class="about" id="about">
   <div class="wrap">
-    <div class="portrait">
-      <img class="photo" src="assets/headshotsuit.jpg" alt="Matt Morgan, founder of Fountain City Strategy" width="607" height="758">
-      <div class="cap">Matt Morgan · Founder</div>
+    <div class="portrait logo">
+      <img class="brandmark" src="assets/logoblue.png" alt="Fountain City Strategy logo. Memorable, detailed, impactful. Established 2026, located in Kansas City." width="900" height="841" loading="lazy">
     </div>
     <div>
       <div class="label">About</div>
