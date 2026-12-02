@@ -14,7 +14,7 @@
 <link rel="canonical" href="https://fountaincitystrategy.com/results.html">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Results | Fountain City Strategy">
-<meta property="og:description" content="Marketing, partnership, and go-to-market strategy for brands ready to grow. Based in Kansas City.">
+<meta property="og:description" content="The best strategy is the one your team can pull off. Results from marketing, partnership, and go-to-market work.">
 <meta property="og:url" content="https://fountaincitystrategy.com/results.html">
 <meta property="og:image" content="https://fountaincitystrategy.com/assets/ogimage.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -203,6 +203,27 @@ a.bl{color:inherit;text-decoration:underline;text-decoration-color:#E1AA7D;text-
 .nav ul a{white-space:nowrap}
 @media (max-width:1100px){.nav ul{gap:20px}.nav ul a{font-size:13px;letter-spacing:.1em}}
 @media (max-width:860px){.nav ul li:not(.keep){display:none}}
+
+/* Results dropdowns */
+details.drop > summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:32px}
+details.drop > summary::-webkit-details-marker{display:none}
+details.drop > summary h2{margin-bottom:0;transition:color .25s}
+details.drop > summary:hover h2{color:var(--dusk)}
+.events details.drop > summary:hover h2{color:var(--mint)}
+details.drop > summary:focus-visible{outline:2px solid var(--sand);outline-offset:8px}
+.chev{flex:0 0 52px;height:52px;border:1.5px solid currentColor;border-radius:50%;position:relative;transition:transform .45s cubic-bezier(.2,.7,.2,1),background .25s}
+.chev::before,.chev::after{content:"";position:absolute;left:50%;top:50%;width:18px;height:1.5px;background:currentColor;transform:translate(-50%,-50%)}
+.chev::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+details.drop[open] .chev::after{transform:translate(-50%,-50%) rotate(0deg)}
+details.drop > summary:hover .chev{background:rgba(225,170,125,.25)}
+.rsec,.events{padding:64px 0;border-top:1px solid var(--line)}
+.dropbody{padding-top:40px}
+.dropbody > .wrap{padding:0}
+.drop.wrap{display:block}
+.events .chev{color:var(--mint)}
+.rsec .chev{color:var(--dusk)}
+.sumtext{flex:1}
+@media (max-width:640px){.rsec,.events{padding:44px 0}.chev{flex-basis:42px;height:42px}}
 </style>
 <link rel="stylesheet" href="assets/motion.css">
 </head>
@@ -210,14 +231,15 @@ a.bl{color:inherit;text-decoration:underline;text-decoration-color:#E1AA7D;text-
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="Fountain City Strategy home"><img src="assets/wordmarkivory.png" alt="Fountain City Strategy"></a>
+    <a class="brand" href="index.html" aria-label="Fountain City Strategy home"><img src="assets/wordmarkivory.png" alt="Fountain City Strategy"></a>
     <nav aria-label="Main">
       <ul>
-        <li><a href="/#services">Services</a></li>
-        <li><a href="/#engagements">Working Together</a></li>
-        <li><a href="/results.html" aria-current="page">Results</a></li>
-        <li><a href="/#about">About</a></li>
-        <li class="keep"><a class="cta" href="/#contact">Contact</a></li>
+        <li><a href="index.html#approach">How I Work</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#engagements">Working Together</a></li>
+        <li><a href="results.html" aria-current="page">Results</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li class="keep"><a class="cta" href="index.html#contact">Contact</a></li>
       </ul>
     </nav>
   </div>
@@ -243,10 +265,12 @@ a.bl{color:inherit;text-decoration:underline;text-decoration-color:#E1AA7D;text-
 </section>
 
 <section class="rsec" id="partnerships">
+  <details class="drop wrap">
+    <summary><div class="sumtext"><div class="label">Partnerships and channel marketing</div>
+      <h2>Partnerships that turned reach into <strong>revenue.</strong></h2></div><span class="chev" aria-hidden="true"></span></summary>
+    <div class="dropbody">
   <div class="wrap two">
     <div>
-      <div class="label">Partnerships and channel marketing</div>
-      <h2>Partnerships that turned reach into <strong>revenue.</strong></h2>
       <p class="fit">Relevant for: D2C and e-commerce, ad-supported media, any brand building partner programs</p>
       <p>As Director of Partnerships at <a class="bl" href="https://spacecowmedia.com" target="_blank" rel="noopener">Space Cow Media</a>, I led the strategy and systems behind partnerships and revenue growth for <a class="bl" href="https://edhrec.com" target="_blank" rel="noopener">EDHREC</a>, <a class="bl" href="https://archidekt.com" target="_blank" rel="noopener">Archidekt</a>, and <a class="bl" href="https://www.cardsphere.com" target="_blank" rel="noopener">Cardsphere</a>. I managed six-figure partnerships and campaigns from negotiation through execution, and built the dashboards that let our team track every sponsorship across paid media, email, social, and editorial.</p>
       <p>I also built the B2B sales pipeline in HubSpot, formalized pricing and client management for a team of three, and worked with the CEO, COO, and CFO on company-wide budgets and EBITDA projections.</p>
@@ -261,6 +285,8 @@ a.bl{color:inherit;text-decoration:underline;text-decoration-color:#E1AA7D;text-
     <div class="label">Brands I've partnered with</div>
     <p>Hasbro · Wizards of the Coast · Kansas City Chiefs · FlyQuest · Fabletics · Dragon Shield · eBay and TCGplayer · Card Kingdom · Ultimate Guard · ReedPop · NordVPN · Shopify · Mediavine · Studio71 · The Command Zone · Commander at Home · Tolarian Community College · Elder Dragon Hijinks</p>
   </div>
+</div>
+  </details>
 </section>
 
 <section class="finder" aria-label="Results by business model">
@@ -280,10 +306,12 @@ a.bl{color:inherit;text-decoration:underline;text-decoration-color:#E1AA7D;text-
 </section>
 
 <section class="rsec alt" id="archidekt">
+  <details class="drop wrap">
+    <summary><div class="sumtext"><div class="label">Archidekt</div>
+      <h2>A deckbuilding platform that nearly <strong>tripled its traffic.</strong></h2></div><span class="chev" aria-hidden="true"></span></summary>
+    <div class="dropbody">
   <div class="wrap two">
     <div>
-      <div class="label">Archidekt</div>
-      <h2>A deckbuilding platform that nearly <strong>tripled its traffic.</strong></h2>
       <p class="fit">Relevant for: SaaS and subscription products, apps, and online tools</p>
       <p>Archidekt is an all-in-one platform where <a class="bl" href="https://magic.wizards.com" target="_blank" rel="noopener">Magic: The Gathering</a> players build, organize, and playtest their decks. I accelerated the growth initiatives behind it, from creator campaigns and event activations to the brand voice and social guidelines our team used every day.</p>
       <p>People didn't just visit more. They stayed longer and used more of the product.</p>
@@ -296,13 +324,17 @@ a.bl{color:inherit;text-decoration:underline;text-decoration-color:#E1AA7D;text-
       <li><strong>22x</strong><span>Social following in nine months, including multiple Instagram posts past 100,000 views</span></li>
     </ul>
   </div>
+</div>
+  </details>
 </section>
 
 <section class="rsec" id="media">
+  <details class="drop wrap">
+    <summary><div class="sumtext"><div class="label">EDHREC, Cardsphere, and owned media</div>
+      <h2>Bigger audiences, and new revenue <strong>from owned channels.</strong></h2></div><span class="chev" aria-hidden="true"></span></summary>
+    <div class="dropbody">
   <div class="wrap two">
     <div>
-      <div class="label">EDHREC, Cardsphere, and owned media</div>
-      <h2>Bigger audiences, and new revenue <strong>from owned channels.</strong></h2>
       <p class="fit">Relevant for: ad-supported media, marketplaces, and newsletters</p>
       <p>EDHREC is one of the largest Magic: The Gathering sites on the internet. Cardsphere is a peer-to-peer card trading platform. I worked with leadership on growth strategy for both, and with our editor in chief to launch two newsletters that turned site visitors into a community.</p>
     </div>
@@ -315,13 +347,17 @@ a.bl{color:inherit;text-decoration:underline;text-decoration-color:#E1AA7D;text-
       <li><strong>New</strong><span>Newsletter ad revenue stream, built from zero in under a year</span></li>
     </ul>
   </div>
+</div>
+  </details>
 </section>
 
 <section class="rsec alt" id="creator">
+  <details class="drop wrap">
+    <summary><div class="sumtext"><div class="label">Creator and audience growth</div>
+      <h2>A show that paid for <strong>itself.</strong></h2></div><span class="chev" aria-hidden="true"></span></summary>
+    <div class="dropbody">
   <div class="wrap two">
     <div>
-      <div class="label">Creator and audience growth</div>
-      <h2>A show that paid for <strong>itself.</strong></h2>
       <p class="fit">Relevant for: creators, influencers, and brands building creator programs</p>
       <p>For over 10 years I hosted and produced the <a class="bl" href="https://www.youtube.com/playlist?list=PLN849Bi2pBJ_rBqBH72MOCy-29ffUlJY1" target="_blank" rel="noopener">EDHRECast</a> podcast and YouTube channel. I grew the audience and built the sponsorships that made the show self-sustaining.</p>
       <p>That shapes how I build creator and influencer programs for clients. I know what creators need from a brand partner, and what a brand needs to see before it renews.</p>
@@ -333,13 +369,17 @@ a.bl{color:inherit;text-decoration:underline;text-decoration-color:#E1AA7D;text-
       <li><strong>Self-funded</strong><span>Fully sustained by sponsor deals, Patreon support, and other revenue I built</span></li>
     </ul>
   </div>
+</div>
+  </details>
 </section>
 
 <section class="events" id="live-events">
+  <details class="drop wrap">
+    <summary><div class="sumtext"><div class="label">Live event marketing</div>
+      <h2>Activations people <strong>stop and use.</strong></h2></div><span class="chev" aria-hidden="true"></span></summary>
+    <div class="dropbody">
   <div class="wrap">
     <div class="intro">
-      <div class="label">Live event marketing</div>
-      <h2>Activations people <strong>stop and use.</strong></h2>
       <p class="fit">Relevant for: live events, trade shows, and consumer brands with a fan community</p>
       <p>Events are where a community meets a brand in person. I plan activations that give attendees something useful in the moment and give partners something they can measure afterward.</p>
     </div>
@@ -375,13 +415,17 @@ a.bl{color:inherit;text-decoration:underline;text-decoration-color:#E1AA7D;text-
       </div>
     </div>
   </div>
+</div>
+  </details>
 </section>
 
 <section class="rsec" id="earlier">
+  <details class="drop wrap">
+    <summary><div class="sumtext"><div class="label">Before Space Cow Media</div>
+      <h2>Growth in software, hospitality, and <strong>nonprofits.</strong></h2></div><span class="chev" aria-hidden="true"></span></summary>
+    <div class="dropbody">
   <div class="wrap two">
     <div>
-      <div class="label">Before Space Cow Media</div>
-      <h2>Growth in software, hospitality, and <strong>nonprofits.</strong></h2>
       <p class="fit">Relevant for: B2B software, hospitality and attractions, and nonprofits</p>
       <p>At <a class="bl" href="https://www.yardi.com" target="_blank" rel="noopener">Yardi Systems</a> I managed software implementations for strategic clients. At <a class="bl" href="https://www.silverdollarcity.com" target="_blank" rel="noopener">Silver Dollar City</a>, I ran campground operations and revenue and managed growth for ticketing partners. As a volunteer leader at <a class="bl" href="https://lvr.org" target="_blank" rel="noopener">Lutheran Valley Retreat</a>, I planned the fundraising events that kept its programs running.</p>
     </div>
@@ -393,6 +437,8 @@ a.bl{color:inherit;text-decoration:underline;text-decoration-color:#E1AA7D;text-
       <li><strong>$500K+</strong><span>A year in programs at Lutheran Valley Retreat, supported by fundraising events I planned, including two annual silent auctions</span></li>
     </ul>
   </div>
+</div>
+  </details>
 </section>
 
 <section class="contact">
@@ -413,6 +459,17 @@ a.bl{color:inherit;text-decoration:underline;text-decoration-color:#E1AA7D;text-
   </div>
 </footer>
 
+<script>
+(function(){
+  function openFromHash(){
+    var id=location.hash.slice(1); if(!id) return;
+    var sec=document.getElementById(id); if(!sec) return;
+    var d=sec.querySelector('details.drop'); if(d) d.open=true;
+  }
+  window.addEventListener('hashchange',openFromHash); openFromHash();
+  document.querySelectorAll('.mgrid a').forEach(function(a){ a.addEventListener('click',function(){ setTimeout(openFromHash,0); }); });
+})();
+</script>
 <script src="assets/motion.js"></script>
 </body>
 </html>
