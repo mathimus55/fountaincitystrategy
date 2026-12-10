@@ -388,3 +388,24 @@ table.tiers th{font-weight:500;font-size:14px;letter-spacing:.12em;text-transfor
 .tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
 .ctaband .btn,.alt-ways a,.contact.full p{overflow-wrap:anywhere}
 @media (max-width:640px){.ctaband .btn{width:100%;text-align:center}.cform{padding:24px 20px 26px}}
+
+/* Results: recommendations */
+.recs{background:var(--ivory);padding:64px 0 56px}
+.recs .label{color:var(--dusk)}
+.recs .rgrid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:22px}
+.rec{background:#F4F2EC;border-top:5px solid var(--sand);padding:30px 32px 28px;display:flex;flex-direction:column}
+.rec blockquote{font-size:16.5px;line-height:1.75;color:#2b2b2b;flex:1}
+.rec blockquote p+p{margin-top:12px}
+.rec figcaption{display:flex;align-items:center;gap:16px;margin-top:24px}
+.rec img{width:60px;height:60px;border-radius:50%;object-fit:cover}
+.rec cite{font-style:normal;font-family:var(--sans);font-size:15px;line-height:1.4;color:#444}
+.rec cite strong{display:block;font-weight:500;font-size:17px;color:var(--charcoal)}
+@media (max-width:860px){.recs .rgrid{grid-template-columns:1fr}.rec{padding:26px 22px 24px}}
+
+/* Results dropdowns: 25% less space above and below each heading */
+.rsec,.events{padding:48px 0}
+@media (max-width:640px){.rsec,.events{padding:33px 0}}
+/* Nine finder cards: three across so the grid has no empty slot */
+.mgrid{grid-template-columns:repeat(3,1fr)}
+@media (max-width:960px){.mgrid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.mgrid{grid-template-columns:1fr}}
