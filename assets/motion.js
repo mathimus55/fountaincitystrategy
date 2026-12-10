@@ -27,10 +27,10 @@
     el.classList.add('split');
   }
 
-  var singles = '.label, h2, h3, p, .actions, .email, .social, .mark, .portrait, figure, .note, .brands p, .rule';
+  var singles = '.label, h2, h3, p, .actions, .email, .social, .mark, .portrait, figure, .note, .brands p, .rule, .case, .cform';
   var groups = [
     '.services .grid', '.visibility ol', '.work .cards', '.principles .grid',
-    '.facts', '.stats', '.mgrid', '.wins', '.evlist'
+    '.facts', '.stats', '.mgrid', '.wins', '.evlist', '.pcards', '.proof .nums', '.terms'
   ];
   var targets = [];
 
@@ -40,9 +40,8 @@
     sec.querySelectorAll('h1').forEach(function(h){ split(h); h.style.setProperty('--d', '.1s'); targets.push(h); });
     sec.querySelectorAll(singles).forEach(function(el){
       if (el.closest('[data-reveal]') || groups.some(function(g){ return el.closest(g); })) return;
-      if (el.tagName === 'H2'){ split(el); }
-      else { el.setAttribute('data-reveal', ''); }
-      el.style.setProperty('--d', ((hero ? .35 : 0) + Math.min(step, 5) * .08) + 's');
+      el.setAttribute('data-reveal', '');
+      el.style.setProperty('--d', ((hero ? .15 : 0) + Math.min(step, 3) * .04) + 's');
       step++;
       targets.push(el);
     });
@@ -50,7 +49,7 @@
       sec.querySelectorAll(g).forEach(function(box){
         Array.prototype.forEach.call(box.children, function(child, n){
           child.setAttribute('data-reveal', '');
-          child.style.setProperty('--d', (n * .09) + 's');
+          child.style.setProperty('--d', (Math.min(n, 4) * .05) + 's');
           targets.push(child);
         });
       });
@@ -80,7 +79,7 @@
       if (en.target.matches('.big, .evnum')) countUp(en.target);
       io.unobserve(en.target);
     });
-  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+  }, { rootMargin: '0px 0px 10% 0px', threshold: 0 });
   void document.body.offsetHeight; // flush styles so the hidden state registers
   // Wait two frames so the hidden state paints before anything reveals
   requestAnimationFrame(function(){ requestAnimationFrame(function(){
