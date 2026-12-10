@@ -409,3 +409,12 @@ table.tiers th{font-weight:500;font-size:14px;letter-spacing:.12em;text-transfor
 .mgrid{grid-template-columns:repeat(3,1fr)}
 @media (max-width:960px){.mgrid{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){.mgrid{grid-template-columns:1fr}}
+/* Home proof strip quote */
+.homequote{margin-top:34px;padding:28px 32px;border-left:4px solid var(--sand);background:rgba(255,255,255,.05);max-width:900px}
+.homequote blockquote{font-size:18px;line-height:1.7;color:var(--ivory)}
+.homequote figcaption{display:flex;align-items:center;gap:14px;margin-top:18px}
+.homequote img{width:56px;height:56px;border-radius:50%;object-fit:cover}
+.homequote cite{font-style:normal;font-family:var(--sans);font-size:15px;line-height:1.4;color:#CFE0E3}
+.homequote cite strong{display:block;font-weight:500;font-size:17px;color:var(--mint)}
+@media (max-width:640px){.homequote{padding:22px 20px}.homequote blockquote{font-size:16.5px}}
+.homequote blockquote{border-left:0;padding-left:0}
