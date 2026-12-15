@@ -5,6 +5,7 @@
 ## Pages
 - Services: https://fountaincitystrategy.com/services.html
 - Results: https://fountaincitystrategy.com/results.html
+- Case studies: https://fountaincitystrategy.com/case-studies.html
 - Pricing: https://fountaincitystrategy.com/pricing.html
 - About: https://fountaincitystrategy.com/about.html
 - Contact: https://fountaincitystrategy.com/contact.html

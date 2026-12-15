@@ -418,3 +418,57 @@ table.tiers th{font-weight:500;font-size:14px;letter-spacing:.12em;text-transfor
 .homequote cite strong{display:block;font-weight:500;font-size:17px;color:var(--mint)}
 @media (max-width:640px){.homequote{padding:22px 20px}.homequote blockquote{font-size:16.5px}}
 .homequote blockquote{border-left:0;padding-left:0}
+
+/* ===== Case studies page ===== */
+.cslink{background:#F4F2EC;padding:40px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cslink .wrap{display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+.cslink p{font-size:18px;margin-top:6px;max-width:640px}
+.cslink .label{color:var(--dusk)}
+.csindex{background:var(--navy);padding:36px 0}
+.csindex ol{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.14)}
+.csindex a{display:flex;flex-direction:column;gap:6px;height:100%;padding:20px 20px 22px;background:var(--navy);color:var(--ivory);text-decoration:none;font-family:var(--sans);min-height:44px}
+.csindex a:hover{background:#2c4866}
+.csindex .n{font-size:22px;font-weight:300;color:var(--mint)}
+.csindex .t{font-size:18px;font-weight:500}
+.csindex .g{font-size:14px;color:#C9D6DA;line-height:1.4}
+.cstudy{padding:80px 0;border-top:1px solid var(--line);scroll-margin-top:70px}
+.cstudy:nth-of-type(even){background:#F4F2EC}
+.cstudy .label{color:var(--dusk)}
+.cstudy h2{margin:14px 0 34px;max-width:900px}
+.cstudy h3{font-family:var(--sans);font-weight:500;font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--dusk);margin-bottom:10px}
+.cs-top{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:start}
+.cs-top p{font-size:17px;line-height:1.75}
+.callout{background:var(--navy);color:var(--ivory);padding:26px 28px;border-left:5px solid var(--sand)}
+.callout h3{color:var(--mint)}
+.callout p{color:#EEF4F2;font-size:16.5px}
+.rl{margin-top:44px}
+.cs-tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cs-tiles div{background:var(--ivory);border:1px solid var(--line);border-top:4px solid var(--sand);padding:20px 20px 18px;display:flex;flex-direction:column;gap:6px}
+.cstudy:nth-of-type(odd) .cs-tiles div{background:#F7F6F1}
+.cs-tiles .k{font-family:var(--sans);font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:#555}
+.cs-tiles strong{font-family:var(--sans);font-weight:500;font-size:30px;color:var(--navy);line-height:1.1}
+.cs-tiles .was{font-family:var(--sans);font-size:14px;color:#666}
+.cs-moves{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:22px 36px}
+.cs-moves li{display:flex;gap:18px;border-top:2px solid var(--line);padding-top:18px}
+.cs-moves .n{font-family:var(--sans);font-size:26px;font-weight:300;color:var(--dusk);line-height:1}
+.cs-moves .cat{font-family:var(--sans);font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--dusk)}
+.cs-moves h4{font-family:var(--sans);font-weight:500;font-size:20px;margin:4px 0 8px}
+.cs-moves p{font-size:16px;line-height:1.7}
+.cs-moves .out{font-family:var(--sans);font-size:15.5px;color:var(--navy);margin-top:8px}
+.cs-moves .out::before{content:"\2192  "}
+.cs-lesson{margin-top:44px;font-size:20px;line-height:1.65;border-left:5px solid var(--sand);padding:4px 0 4px 26px;max-width:880px}
+.cs-lesson span{display:block;font-family:var(--sans);font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--dusk);margin-bottom:8px}
+.cs-links{margin-top:34px;display:flex;gap:26px;flex-wrap:wrap;align-items:center}
+.sharelink{font-family:var(--sans);font-size:15px;color:var(--dusk);min-height:44px;display:inline-flex;align-items:center;text-underline-offset:3px}
+@media (max-width:1000px){.csindex ol{grid-template-columns:1fr 1fr}.cs-tiles{grid-template-columns:1fr 1fr}.cs-top,.cs-moves{grid-template-columns:1fr}}
+@media (max-width:560px){.csindex ol{grid-template-columns:1fr}.cstudy{padding:56px 0}.cs-tiles strong{font-size:26px}}
+
+/* Print or save as PDF: one clean document */
+@media print{
+  header.nav,.menubtn,footer,.ctaband,.phero .actions,.cs-links,.csindex{display:none!important}
+  .phero{background:none;color:#000;padding:0 0 20px}
+  .phero .label,.phero h1,.phero p{color:#000}
+  .cstudy{padding:28px 0;page-break-before:always;background:none!important}
+  [data-reveal]{opacity:1!important;transform:none!important}
+  .callout{background:#eee;color:#000}.callout p,.callout h3{color:#000}
+}
