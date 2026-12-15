@@ -472,3 +472,7 @@ table.tiers th{font-weight:500;font-size:14px;letter-spacing:.12em;text-transfor
   [data-reveal]{opacity:1!important;transform:none!important}
   .callout{background:#eee;color:#000}.callout p,.callout h3{color:#000}
 }
+.csindex ol{grid-template-columns:repeat(3,1fr)}
+@media (max-width:1000px){.csindex ol{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.csindex ol{grid-template-columns:1fr}}
+.cs-links .btn{font-size:14px}

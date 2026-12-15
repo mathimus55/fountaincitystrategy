@@ -15,14 +15,4 @@
     });
   }
 
-  // Copy a link to one case study
-  document.querySelectorAll('[data-share]').forEach(function(a){
-    a.addEventListener('click', function(e){
-      e.preventDefault();
-      var url = location.origin + location.pathname + a.getAttribute('href');
-      var done = function(){ var t = a.textContent; a.textContent = 'Link copied'; setTimeout(function(){ a.textContent = t; }, 2000); };
-      if (navigator.clipboard){ navigator.clipboard.writeText(url).then(done, function(){ location.hash = a.getAttribute('href'); }); }
-      else { location.hash = a.getAttribute('href'); }
-    });
-  });
 })();
