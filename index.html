@@ -71,6 +71,44 @@
 </script>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/motion.css">
+<style>
+.proof .clientquote{margin-top:0}
+.proof .clientquote blockquote{font-size:21px}
+.proof .local strong{color:var(--ivory)}
+.proof .numslabel{margin:34px 0 14px;font-family:var(--sans);font-size:16px;color:#E6EEF0}
+.proof .cred{margin-top:18px;font-family:var(--sans);font-size:15px;color:#E6EEF0}
+.problem{background:#F4F2EC;padding:96px 0}
+.pains{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}
+.pains blockquote{background:var(--ivory);border-left:4px solid var(--sand);padding:26px 24px;font-size:18px;line-height:1.6;color:var(--charcoal)}
+.problem .why{margin-top:34px;max-width:760px;font-size:18px;line-height:1.7}
+.alts{padding:96px 0}
+.altgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}
+.altgrid div{border-top:3px solid var(--charcoal);padding-top:20px}
+.altgrid h3{margin-bottom:10px}
+.altgrid p{font-size:16px;color:#3b3b3b}
+.belief{margin-top:56px;background:var(--dusk);color:var(--ivory);padding:40px 44px}
+.belief .bigline{font-family:var(--sans);font-size:clamp(22px,2.4vw,30px);line-height:1.3;color:var(--mint);margin-bottom:18px}
+.belief p{font-size:17px;line-height:1.7;max-width:820px}
+.offer{background:#F4F2EC;padding:96px 0}
+.offerhead{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:48px;align-items:start}
+.offer .lede2{font-family:var(--sans);font-size:21px;line-height:1.45;color:var(--navy);margin:14px 0}
+.pricebox{background:var(--ivory);border-top:5px solid var(--dusk);padding:30px 28px}
+.pricebox .price{font-family:var(--sans);font-size:40px;font-weight:500;color:var(--navy);line-height:1.1}
+.pricebox .price small{font-size:17px;font-weight:400;color:#555}
+.pricebox ul{margin:16px 0 22px;padding-left:20px;font-size:16px;line-height:1.8}
+.pricebox .btn{display:block;text-align:center}
+.offer .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:56px}
+.offer .step{font-family:var(--sans);font-size:44px;font-weight:300;color:var(--dusk);line-height:1}
+.offer .steps h3{margin:12px 0 4px}
+.offer .when{display:block;font-family:var(--sans);font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#8a5a33;margin-bottom:10px}
+.offer .steps p{font-size:16px;color:#3b3b3b}
+.needs{margin-top:48px;background:var(--ivory);padding:28px 32px}
+.needs ul{margin-top:12px;padding-left:20px;font-size:16px;line-height:1.8;columns:2;column-gap:40px}
+.offer .starter{margin-top:32px;font-size:17px}
+.offer .starter a{color:var(--navy);text-decoration-color:var(--sand);text-underline-offset:3px}
+.offer .starter .more-link{margin-left:10px}
+@media (max-width:900px){.pains,.altgrid,.offer .steps,.offerhead{grid-template-columns:1fr}.needs ul{columns:1}.belief{padding:30px 24px}}
+</style>
 </head>
 <body>
 
@@ -110,18 +148,81 @@
   </div>
 </section>
 
-<section class="proof" aria-label="Results at a glance">
+<section class="proof" aria-label="Proof">
   <div class="wrap">
+    <figure class="homequote clientquote">
+      <blockquote>"You made it very easy to convince the rest of the board to say yes to expanding our level of involvement going into next year."</blockquote>
+      <figcaption><cite><strong>Clayton Anderson</strong>Founder and President, SHINE With Joy Foundation, Kansas City</cite></figcaption>
+    </figure>
+    <p class="local"><strong>Kansas City client work:</strong> SHINE With Joy's volunteers were each doing their own thing with no shared plan. I built their 2027 brand and marketing strategy, plus a communications plan, brand voice and content calendar their volunteers can run in the hours they already give. <a href="results.html#kansas-city">See the work</a></p>
+    <p class="numslabel">Before Fountain City Strategy, I led marketing, partnerships and operations teams to:</p>
     <div class="nums">
       <div><strong>&lt;$1M → $3.5M</strong><span>Resort revenue in 18 months, leading a front-line team of 25</span></div>
       <div><strong>$2.5M</strong><span>Revenue lift in three months from a software rollout I led across a client portfolio</span></div>
-      <div><strong>+180%</strong><span>Daily traffic for a free online tool, with a small team and no ad budget</span></div>
+      <div><strong>+180%</strong><span>Daily traffic for a free online tool, as its first marketing hire with no ad budget</span></div>
     </div>
-    <p class="local">Right here in Kansas City: <a href="results.html#kansas-city">growth and fundraising strategy for the SHINE With Joy Foundation</a>.</p>
-    <figure class="homequote">
-      <blockquote>"What stood out most working with Matt was his instinct for relationships and brand. He has the ability to build genuine, durable connections with partners, the kind of trust that makes high-level conversations productive rather than transactional."</blockquote>
-      <figcaption><img src="assets/morgansanchez.jpg" alt="Morgan Sanchez" width="56" height="56" loading="lazy"><cite><strong>Morgan Sanchez</strong>VP, Content Marketing Operations, Space Cow Media</cite></figcaption>
-    </figure>
+    <p class="cred">Certified in Marketing Analytics, University of Virginia Darden School of Business (Coursera)</p>
+  </div>
+</section>
+
+<section class="problem" id="problem">
+  <div class="wrap">
+    <div class="intro">
+      <div class="label">Sound familiar?</div>
+      <h2>You know where you want to go. <strong>Getting there is the hard part.</strong></h2>
+    </div>
+    <div class="pains">
+      <blockquote>"Everyone is doing their own thing, and there's no plan tying it together."</blockquote>
+      <blockquote>"We believe in our product. We just don't know how to grow the numbers that matter."</blockquote>
+      <blockquote>"We're posting and trying things, but nobody can say what's actually working."</blockquote>
+    </div>
+    <p class="why">Most small teams can give marketing about 10 to 15 hours a week. As 2027 plans get set, those hours either go toward one plan everyone follows, or get spread across good ideas that never add up.</p>
+  </div>
+</section>
+
+<section class="alts" id="options">
+  <div class="wrap">
+    <div class="intro">
+      <div class="label">Your other options</div>
+      <h2>Most teams try one of three things <strong>first.</strong></h2>
+    </div>
+    <div class="altgrid">
+      <div><h3>Figure it out yourselves</h3><p>Plenty of drive, but no overall strategy or way to measure success. Decisions run on gut feel.</p></div>
+      <div><h3>Hire an agency</h3><p>They take the work off your plate, then take the know-how with them when they leave. Success is often loosely defined, and your team never learns to own it.</p></div>
+      <div><h3>Hire a full-time CMO</h3><p>The right leadership, at a salary most growing teams can't cover yet.</p></div>
+    </div>
+    <div class="belief">
+      <p class="bigline">The most expensive marketing plan is the one your team can't run. It turns good strategy into an expensive bookmark.</p>
+      <p>I step into your team as a part-time marketing lead, learn what your people can actually handle, and build the plan around them. I've been a team's first marketing hire, led a staff of 25, and presented to CFOs representing billions in assets, so I can build for the stage you're at today and the one you're growing into.</p>
+    </div>
+  </div>
+</section>
+
+<section class="offer" id="offer">
+  <div class="wrap">
+    <div class="offerhead">
+      <div>
+        <div class="label">The offer</div>
+        <h2>Fractional <strong>Marketing Lead.</strong></h2>
+        <p class="lede2">A part-time marketing leader who builds a plan your team can run, then stays to help you run it.</p>
+        <p>By the end of month one, you'll have a master plan for the next 3 to 12 months, sized to the hours your team actually has, and reporting that shows what's working.</p>
+      </div>
+      <div class="pricebox">
+        <div class="price">$12,000 <small>a month</small></div>
+        <ul><li>60 hours of my time each month</li><li>Three-month minimum</li><li>Small business and nonprofit discounts available</li></ul>
+        <a class="btn primary" href="https://calendar.app.google/jXDC6Cc66WKd46dn9" target="_blank" rel="noopener">Book a 30-minute call</a>
+      </div>
+    </div>
+    <div class="steps">
+      <div><div class="step">01</div><h3>Find the gaps</h3><span class="when">Weeks 1 and 2</span><p>A kickoff call, a review of your sales and analytics, and conversations with your team about what they can take on.</p></div>
+      <div><div class="step">02</div><h3>Build a plan you can run</h3><span class="when">Weeks 3 and 4</span><p>A master go-to-market document, templates and a calendar sized to your team's hours.</p></div>
+      <div><div class="step">03</div><h3>Lead and coach</h3><span class="when">Month 2 onward</span><p>Weekly check-ins, hands-on help, and a monthly report. The plan grows as your team does.</p></div>
+    </div>
+    <div class="needs">
+      <h3>What it takes from you</h3>
+      <ul><li>One kickoff call</li><li>Access to your sales and analytics, like Shopify, Google Analytics and any dashboards you use</li><li>One point person on your team</li><li>About 10 to 15 hours a week from your team to run the plan</li></ul>
+    </div>
+    <p class="starter">Not ready for a monthly commitment? <a href="https://calendar.app.google/jXDC6Cc66WKd46dn9" target="_blank" rel="noopener">Start with a one-hour session for $250</a> on one problem, like a launch, a partner deal or a second opinion on your plan. <a class="more-link" href="pricing.html">See all pricing</a></p>
   </div>
 </section>
 
@@ -139,37 +240,6 @@
       <div class="service"><div class="num">05</div><h3>Sales enablement</h3><p>Decks, one-pagers, training, and outreach your people will actually use.</p><a class="go" href="services.html#enablement">See an example</a></div>
       <div class="service"><div class="num">06</div><h3>Measurement</h3><p>Reporting you read and act on.</p><a class="go" href="services.html#measurement">See an example</a></div>
     </div>
-  </div>
-</section>
-
-<section class="principles approach" id="how">
-  <div class="wrap">
-    <div class="intro">
-      <div class="label">How it works</div>
-      <h2>A plan sized to <strong>the people you have.</strong></h2>
-    </div>
-    <div class="grid">
-      <div><div class="rule"></div><div class="step">01</div><h3>Find the gaps</h3><p>An honest look at what is holding growth back.</p></div>
-      <div><div class="rule"></div><div class="step">02</div><h3>Build a plan you can run</h3><p>Priorities matched to your time and budget today.</p></div>
-      <div><div class="rule"></div><div class="step">03</div><h3>Lay the groundwork</h3><p>A roadmap that grows with your business over the next year.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="pricing" id="pricing">
-  <div class="wrap">
-    <div class="intro">
-      <div class="label">Pricing</div>
-      <h2>Clear starting points, <strong>no guesswork.</strong></h2>
-      <p>Not sure which fits? Start with an hour. Small business and nonprofit discounts are available, so ask about them on our call.</p>
-    </div>
-    <div class="pcards">
-      <div class="pcard start"><span class="flag">Start here</span><h3>Hourly advisory</h3><div class="price">$250 <small>an hour</small></div><p>A focused session on one problem: a launch, a partner deal, or a second opinion on your plan.</p><a class="btn dark" href="https://calendar.app.google/jXDC6Cc66WKd46dn9" target="_blank" rel="noopener">Book a call</a></div>
-      <div class="pcard"><h3>Fixed-fee project</h3><div class="price">Quoted <small>to scope</small></div><p>An audit, launch plan, or partner program with one set price and timeline.</p><a class="btn dark" href="https://calendar.app.google/jXDC6Cc66WKd46dn9" target="_blank" rel="noopener">Book a call</a></div>
-      <div class="pcard"><h3>Monthly retainer</h3><div class="price">From $4,000 <small>a month</small></div><p>Steady help each month, from 20 hours. Three-month minimum.</p><a class="btn dark" href="https://calendar.app.google/jXDC6Cc66WKd46dn9" target="_blank" rel="noopener">Book a call</a></div>
-      <div class="pcard"><h3>Fractional leadership</h3><div class="price">Quoted <small>to scope</small></div><p>A part-time marketing or partnerships lead who owns the plan with you.</p><a class="btn dark" href="https://calendar.app.google/jXDC6Cc66WKd46dn9" target="_blank" rel="noopener">Book a call</a></div>
-    </div>
-    <p class="note"><a class="more-link" href="pricing.html">Full pricing and how it works</a></p>
   </div>
 </section>
 

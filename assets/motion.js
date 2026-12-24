@@ -30,7 +30,7 @@
   var singles = '.label, h2, h3, p, .actions, .email, .social, .mark, .portrait, figure, .note, .brands p, .rule, .case, .cform';
   var groups = [
     '.services .grid', '.visibility ol', '.work .cards', '.principles .grid',
-    '.facts', '.stats', '.mgrid', '.wins', '.evlist', '.pcards', '.proof .nums', '.terms'
+    '.facts', '.stats', '.mgrid', '.wins', '.evlist', '.pcards', '.proof .nums', '.terms', '.pains', '.altgrid', '.offer .steps'
   ];
   var targets = [];
 
